@@ -1,0 +1,4 @@
+Revised Kubernetes for an hour
+Coding practice 
+English speaking for an hour
+Revised CI/CD for an hour
